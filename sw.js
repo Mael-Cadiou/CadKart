@@ -1,6 +1,6 @@
 /* offline copy: every file of one build is stored together, so versions never mix.
    __VERSION__ and __FILES__ are filled in by vite.config.js */
-const PREFIX='frostpine-',CACHE=PREFIX+'cbe2f467a364',FILES=["./","assets/GLTFLoader-DRsjw7s9.js","assets/RGBELoader-DdAsck6e.js","assets/barlow-condensed-latin-500-normal-DLARx6nb.woff2","assets/barlow-condensed-latin-700-normal-BiX1y-Li.woff2","assets/barlow-condensed-latin-800-italic-BR5gTf96.woff2","assets/index-BGT9SSdF.js","assets/index-_78znMVp.css","icons/apple-180.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest"];
+const PREFIX='frostpine-',CACHE=PREFIX+'c872061fc46e',FILES=["./","assets/GLTFLoader-Dt5JSadh.js","assets/RGBELoader-BthSsoX8.js","assets/barlow-condensed-latin-500-normal-DLARx6nb.woff2","assets/barlow-condensed-latin-700-normal-BiX1y-Li.woff2","assets/barlow-condensed-latin-800-italic-BR5gTf96.woff2","assets/index-CxiXFO0l.js","assets/index-V0TgHtBH.css","icons/apple-180.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 // other sites on the same address keep their own caches: only ours are removed
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
