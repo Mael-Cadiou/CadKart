@@ -13,8 +13,8 @@
 <meta name="apple-mobile-web-app-title" content="Frostpine">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="A 3D snow rally racing game played in the browser, with keyboard, touch or gamepad.">
-  <script type="module" crossorigin src="./assets/index-C95IS-9B.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-pdO-TG7R.css">
+  <script type="module" crossorigin src="./assets/index-BNQTXkHF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CQI-ueF_.css">
 </head>
 <body>
 <noscript>Frostpine Rally needs JavaScript.</noscript>
@@ -26,11 +26,20 @@
 <canvas id="map" width="300" height="300" aria-label="Track map"></canvas>
 <div id="msg" aria-live="polite"></div>
 <div id="warn" role="alert" hidden>WRONG WAY</div>
-<div id="opts"><button id="pause" hidden>Pause</button><button id="mute">Sound on</button><button id="sky">Sky: auto</button><button id="qual">Graphics: high</button><button id="loadcar">Load my car (.glb)</button><button id="turncar" hidden>Turn my car</button><button id="loadsky">Load sky (.hdr)</button><input id="carfile" type="file" accept=".glb" hidden><input id="skyfile" type="file" accept=".hdr" hidden></div>
+<div id="ask" role="alert" hidden></div>
+<div id="hint" hidden></div>
+<div id="note" aria-live="polite"></div>
+<div id="title" aria-live="polite"></div>
+<div id="opts"><button id="pause" hidden>Pause</button><button id="again2" hidden>Restart</button><button id="song" aria-label="Music">♪</button></div>
+<div id="shelf" hidden>
+<div id="lookRow" class="row"><button id="mute" class="alt">Sound on</button><button id="qual" class="alt">Graphics: high</button><button id="sky" class="alt">Sky: auto</button><button id="loadsky" class="alt">Load sky (.hdr)</button></div>
+<div id="carRow" class="row"><button id="loadcar" class="alt">Load my car (.glb)</button><button id="turncar" class="alt" hidden>Turn my car</button></div>
+<input id="carfile" type="file" accept=".glb" hidden><input id="skyfile" type="file" accept=".hdr" hidden>
+</div>
 <div id="touch">
 <div class="grp" id="steer"><span class="pad" data-k="left" style="left:16px;bottom:24px">◀</span><span class="pad" data-k="right" style="left:96px;bottom:24px">▶</span></div>
 <div class="grp" id="pedals"><span class="pad" data-k="up" style="right:16px;bottom:96px">GAS</span><span class="pad" data-k="boost" style="right:96px;bottom:96px">BOOST</span><span class="pad" data-k="down" style="right:96px;bottom:24px">BRAKE</span><span class="pad" data-k="hand" style="right:16px;bottom:24px">DRIFT</span></div>
-<div id="tools"><button id="camBtn">Camera</button><button id="roadBtn">To road</button></div>
+<div id="tools"><button id="camBtn">Camera</button><button id="roadBtn">To road</button><button id="redoBtn">Restart</button></div>
 </div>
 <div id="overlay"><div id="card"><h1>Frostpine Rally</h1><p>Loading…</p>
 </div></div>
