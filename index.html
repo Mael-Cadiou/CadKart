@@ -13,12 +13,12 @@
 <meta name="apple-mobile-web-app-title" content="Frostpine">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="A 3D snow rally racing game played in the browser, with keyboard, touch or gamepad.">
-  <script type="module" crossorigin src="./assets/index-B2PwbikJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DRGO9ETC.css">
+  <script type="module" crossorigin src="./assets/index-RLA6KzpV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBtJcPJd.css">
 </head>
 <body>
 <noscript>Frostpine Rally needs JavaScript.</noscript>
-<div id="app">
+<div id="app" class="in-home">
 <canvas id="view"></canvas>
 <div class="hud" id="pos"><div class="big" id="place">6/6</div><div class="lbl" id="lap">LAP 1/3</div><div id="gaps" hidden><div id="gapA"></div><div id="gapB"></div></div></div>
 <div class="hud" id="time"><div id="clock">0:00.00</div><div class="lbl" id="best">BEST LAP --</div><div class="lbl">DRIFT <span id="drift">0</span></div></div>
@@ -44,7 +44,7 @@
 <div class="grp" id="pedals"><span class="pad" data-k="up" style="right:16px;bottom:96px">GAS</span><span class="pad" data-k="boost" style="right:96px;bottom:96px">BOOST</span><span class="pad" data-k="down" style="right:96px;bottom:24px">BRAKE</span><span class="pad" data-k="hand" style="right:16px;bottom:24px">DRIFT</span></div>
 <div id="tools"><button id="camBtn">Camera</button><button id="roadBtn">To road</button><button id="redoBtn">Restart</button></div>
 </div>
-<div id="overlay"><div id="card"><h1>Frostpine Rally</h1><p>Loading…</p>
+<div id="overlay" class="home"><div id="card" class="home"><h1>Frostpine <span>Rally</span></h1><p class="wait">Loading…</p>
 </div></div>
 </div>
 </body>
